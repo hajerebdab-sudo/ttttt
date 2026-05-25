@@ -1,0 +1,1696 @@
+/* 1. إعدادات عامة (General Styles) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* 2. الشريط العلوي (Top Bar) */
+.top-bar {
+    background-color: #f8f8f8;
+    padding: 10px 0;
+    font-size: 13px;
+    border-bottom: 1px solid #eee;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.top-links span {
+    margin-right: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.top-links span:hover {
+    color: #ff7052;
+}
+
+/* 3. الرأس (Header) */
+header {
+    padding: 25px 0;
+    background: #fff;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #ff7052;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover, .active {
+    color: #ff7052;
+}
+
+.header-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.header-icons i {
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.header-icons i:hover {
+    color: #ff7052;
+}
+
+/* 4. قسم الواجهة (Hero Section) */
+
+.hero {
+    background-color: #e3edf6;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.hero-text span {
+    color: #ff7052;
+    font-weight: 600;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 {
+    font-size: 65px;
+    margin-bottom: 30px;
+    line-height: 1.1;
+    color: #222;
+}
+
+/* --- حركات الأنميشن (Animations) --- */
+
+/* 1. نص "40% OFF" يجي من اليسار بسرعة */
+.fade-in {
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+}
+
+/* 2. العنوان الرئيسي يتأخر شوية ويجي من اليسار */
+.fade-in-delay-1 {
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.3s;
+}
+
+/* 3. الزر يتأخر أكثر ويطلع */
+.fade-in-delay-2 {
+    opacity: 0;
+    animation: slideInLeft 0.8s ease-out forwards;
+    animation-delay: 0.6s;
+}
+
+/* 4. الصورة تطلع من اليمين ببطء وسلاسة */
+.fade-in-right {
+    opacity: 0;
+    animation: slideInRight 1.2s ease-out forwards;
+    animation-delay: 0.2s;
+    max-width: 550px;
+}
+
+/* تعريف الحركات بالـ Keyframes */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(100px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* زر الشوب والتحسينات */
+/* تنسيق قسم النص العلوي (الخط البرتقالي والنص) */
+.up-off {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.up-off .line {
+    width: 40px;
+    height: 2px;
+    background-color: #ff7052; /* اللون البرتقالي للخط */
+    display: inline-block;
+}
+
+.up-off .text-off {
+    color: #333;
+    font-weight: 600;
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* زر Shop Now البيضاوي والمطابق للفيديو */
+.btn-shop {
+    display: inline-block;
+    background-color: #0a0a0a59; /* اللون الاسودالمباشر كما في الصورة */
+    color: #fff;
+    padding: 12px 35px;
+    font-size: 16px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 50px; /* السر في الشكل البيضاوي */
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 20px rgba(255, 112, 82, 0.2); /* ظل برتقالي ناعم تحت الزر */
+    border: 2px solid transparent;
+}
+
+.btn-shop:hover {
+    background-color: #ff7052; /* يتغير البرتقالي عند تمرير الماوس عكس الافتراضي */
+    transform: translateY(-3px); /* رفعة بسيطة */
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+/* 5. قسم المميزات (Features) */
+.features {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.feature-item {
+    flex: 1;
+}
+
+.feature-item i {
+    font-size: 40px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.feature-item h4 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.feature-item p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* 6. قسم المنتجات (Products Section) */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.product-tabs {
+    margin-top: 15px;
+}
+
+.product-tabs span {
+    margin: 0 20px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #999;
+    transition: 0.3s;
+}
+
+.product-tabs span:hover, .product-tabs .active {
+    color: #ff7052;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    padding-bottom: 80px;
+}
+
+/* 7. كرت المنتج وحركات الأنميشن (Product Card & Animation) */
+.product-card {
+    position: relative;
+    background: #fff;
+    transition: 0.4s;
+}
+
+.product-img {
+    position: relative;
+    background-color: #f8f8f8;
+    overflow: hidden;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img img {
+    width: 90%;
+    transition: 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #ff7052;
+    color: #fff;
+    padding: 4px 12px;
+    font-size: 13px;
+    border-radius: 2px;
+    z-index: 5;
+}
+
+/* الأيقونات التي تظهر في المنتصف */
+.product-actions {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) translateY(30px);
+    display: flex;
+    gap: 12px;
+    opacity: 0;
+    transition: 0.4s ease;
+    z-index: 10;
+}
+
+.product-actions i {
+    background: #fff;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.product-actions i:hover {
+    background: #ff7052;
+    color: #fff;
+    transform: translateY(-5px);
+}
+
+/* زر "Add to cart" الذي يصعد من الأسفل */
+.add-to-cart {
+    position: absolute;
+    bottom: -60px;
+    left: 0;
+    width: 100%;
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    z-index: 10;
+}
+
+.add-to-cart:hover {
+    background: #ff7052;
+}
+
+/* تفعيل الأنميشن عند تمرير الماوس (Hover) */
+.product-card:hover .product-img img {
+    transform: scale(1.15);
+}
+
+.product-card:hover .product-actions {
+    opacity: 1;
+    transform: translate(-50%, -50%) translateY(0);
+}
+
+.product-card:hover .add-to-cart {
+    bottom: 0;
+}
+
+/* معلومات المنتج */
+.product-info {
+    padding: 20px 0;
+    text-align: center;
+}
+
+.product-info h4 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #444;
+}
+
+.price {
+    color: #ff7052;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #bbb;
+    font-weight: 400;
+    font-size: 14px;
+    margin-left: 8px;
+}
+/* ============================================================
+   START: Header Dropdowns & Mega Menu (كود القوائم المنسدلة)
+   ============================================================ */
+
+/* تنسيق القائمة الرئيسية */
+.main-nav {
+    display: flex;
+    list-style: none;
+}
+
+.main-nav > li {
+    position: relative; 
+    padding: 15px;
+}
+
+.main-nav li a i {
+    font-size: 10px;
+    margin-left: 3px;
+}
+
+/* تنسيق القائمة المنسدلة العادية لتكون عمودية */
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #fff;
+    width: 220px; /* عرض مناسب للقائمة المنسدلة */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    padding: 10px 0;
+    list-style: none;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.4s ease;
+    border-top: 2px solid #ff7052;
+    z-index: 1000;
+    
+    /* الإضافة المهمة هنا */
+    display: flex;
+    flex-direction: column; 
+    text-align: left;
+}
+
+/* تنسيق الروابط داخلها */
+.dropdown li {
+    width: 100%;
+}
+
+.dropdown li a {
+    display: block;
+    padding: 10px 25px;
+    white-space: nowrap; /* يمنع النص من النزول لسطر جديد */
+    color: #333 !important;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.dropdown li a:hover {
+    background-color: #f9f9f9;
+    color: #ff7052 !important;
+    padding-left: 30px; /* حركة بسيطة عند التمرير */
+}
+
+/* الميجا منيو العريضة (Mega Menu) */
+.mega-menu {
+    position: absolute;
+    top: 100%;
+    left: -150px; 
+    background: #fff;
+    width: 550px;
+    display: flex;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    padding: 25px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: 0.4s ease;
+    border-top: 2px solid #ff7052;
+    z-index: 1000;
+}
+
+/* إظهار القوائم عند تمرير الماوس */
+.main-nav li:hover .dropdown, 
+.has-mega:hover .mega-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown li a, .mega-column a {
+    display: block;
+    padding: 8px 20px;
+    color: #666 !important;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.mega-column {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.mega-column strong {
+    font-size: 14px;
+    color: #222;
+    margin-bottom: 15px;
+    padding-left: 10px;
+}
+
+.dropdown li a:hover, .mega-column a:hover {
+    color: #ff7052 !important;
+    padding-left: 25px;
+}
+
+/* ============================================================
+   END: Header Dropdowns & Mega Menu
+   ============================================================ */
+   /* تنسيق عنصر الميزة */
+.feature-item {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    transition: all 0.3s ease; /* سلاسة الحركة */
+    cursor: pointer;
+}
+
+/* تنسيق الأيقونة الأساسي */
+.feature-item i {
+    font-size: 40px;
+    color: #333; /* اللون الأسود الافتراضي */
+    margin-bottom: 20px;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* حركة ناعمة جداً */
+}
+
+/* التأثير عند تمرير الماوس (Hover) */
+.feature-item:hover i {
+    color: #ff7052; /* يتغير للبرتقالي */
+    transform: translateY(-10px); /* تتحرك للأعلى شوية */
+}
+
+/* اختياري: لو تبي النص حتى هو يتأثر */
+.feature-item:hover h4 {
+    color: #ff7052;
+    transition: 0.3s;
+}
+/* تنسيق الحاوية الأساسية للبانرات */
+.furniture-banner {
+    display: flex;
+    justify-content: center; /* توسيط العناصر */
+    gap: 30px; /* مسافة بين الصورتين */
+    padding: 50px 0;
+    width: 100%;
+}
+
+.banner-item {
+    flex: 1; /* كل صورة تاخد نص المساحة بالضبط */
+    position: relative;
+    overflow: hidden;
+    height: 300px; /* طول ثابت للبانر عشان يكونوا متساويين */
+    border-radius: 8px;
+    background-color: #f5f5f5; /* لون خلفية احتياطي */
+}
+
+.banner-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* هادي أهم خاصية عشان الصورة تعبي المربع بدون ما تتمطط */
+    transition: transform 0.6s ease;
+}
+
+/* محتوى النص فوق الصورة */
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    z-index: 2;
+    pointer-events: none; /* عشان الماوس يمر للصورة ويشتغل الـ Hover */
+}
+
+/* زر الـ Shop Now الصغير داخل البانر */
+.btn-shop-sm {
+    display: inline-block;
+    background-color: #ff7052;
+    color: #fff;
+    padding: 10px 30px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 14px;
+    pointer-events: auto; /* رجوع التفاعل للزر */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: all 0.4s ease;
+}
+
+/* التأثير عند التمرير */
+.banner-item:hover img {
+    transform: scale(1.1); /* تكبير الصورة */
+}
+
+.banner-item:hover .btn-shop-sm {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+/* ============================================================
+   START: Hot Products & Scroll Reveal Animation
+   ============================================================ */
+
+/* تنسيق عنوان قسم المنتجات والتبويبات */
+.products-section {
+    padding: 60px 0;
+}
+
+.product-price {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+}
+/* ============================================================
+   تنسيق البانرات (New Furniture & Old Furniture) لتكون بجنب بعض
+   ============================================================ */
+.furniture-banner {
+    display: flex;         /* يجعل العناصر بجانب بعضها */
+    flex-direction: row;   /* ترتيب أفقي */
+    justify-content: space-between;
+    gap: 30px;             /* مسافة بين الصورتين */
+    width: 100%;
+    margin: 40px auto;
+    box-sizing: border-box;
+}
+
+.furniture-banner .banner-item {
+    flex: 1;               /* كل بانر يأخذ 50% من المساحة بالتساوي */
+    position: relative;
+    overflow: hidden;
+    height: 280px;         /* ارتفاع ثابت ومناسب للبانر */
+    border-radius: 4px;
+}
+
+.furniture-banner .banner-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;     /* تغطية كامل المربع بدون تشويه الصورة */
+    transition: transform 0.5s ease;
+}
+
+/* ============================================================
+   تنسيق شبكة المنتجات (Hot Products) لتكون أربعة بجانب بعض
+   ============================================================ */
+.products-section {
+    width: 100%;
+    margin: 50px auto;
+    box-sizing: border-box;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.product-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.product-tabs span {
+    cursor: pointer;
+    font-weight: 500;
+    color: #666;
+    transition: 0.3s;
+}
+
+.product-tabs span.active, .product-tabs span:hover {
+    color: #ff7052;
+}
+
+/* شبكة عرض كروت المنتجات */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* السر هنا: تقسيم الصف لـ 4 أعمدة متساوية بالعرض */
+    gap: 25px;                             /* المسافة بين كروت المنتجات */
+    width: 100%;
+}
+
+/* تنسيق كرت المنتج الفردي */
+.product-card {
+    background: #fff;
+    border-radius: 4px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.product-img-wrapper {
+    position: relative;
+    background: #f9f9f9;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+}
+
+.product-img-wrapper img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* ============================================================
+   تأثير السكرول السحري لظهور وثبات المحتوى عند النزول
+   ============================================================ */
+
+/* 1. الحالة البدائية للعناصر قبل ما تنزل بالصفحة */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(60px); /* تكون نازلة لتحت بـ 60 بكسل */
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    
+    /* ربط الحركة بالـ Scroll الفعلي للشاشة */
+    animation: revealOnScroll both;
+    animation-timeline: view();
+    animation-range: entry 5% contain 35%;
+}
+
+/* 2. الحركة: الارتفاع والظهور الكامل والثبات */
+@keyframes revealOnScroll {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0); /* تركب لمكانها الطبيعي وتثبت */
+    }
+}
+
+/* 3. دعم احتياطي للمتصفحات اللي ما تقراش في خاصية animation-timeline */
+@supports not (animation-timeline: view()) {
+    .scroll-reveal {
+        opacity: 1 !important;
+        transform: translateY(0) !important;
+        animation: none !important;
+    }
+}
+/* ======================================================== */
+/* كود السحر والربط الذكي للتبويبات والأيقونات (CSS الصافي) */
+/* ======================================================== */
+
+/* 1. تنسيق المنيو الفوقي وجعله في منتصف الشاشة */
+.product-tabs {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 35px !important;
+    margin-bottom: 40px !important;
+    width: 100% !important;
+}
+/* ======================================================== */
+/* الكود النهائي الموحد: قسم Hot Products والفلترة الذكية */
+/* ======================================================== */
+
+/* 1. تنسيق الحاوية الرئيسية (العنوان فوق وتحته التبويبات في النص) */
+.section-title-hot-products {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin-top: 60px !important;
+    margin-bottom: 40px !important;
+    gap: 20px !important;
+}
+
+/* 2. تنسيق كلمة Hot Products باللون البرتقالي */
+.section-title-hot-products h2 {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    color: #ff6f61 !important; /* اللون البرتقالي السحري */
+    margin: 0 !important;
+    text-align: center !important;
+}
+
+/* 3. تنسيق حاوية التبويبات وتوسيطها */
+.section-title-hot-products .product-tabs {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 30px !important;
+    margin: 0 !important;
+    width: auto !important;
+}
+
+/* 4. تنسيق أزرار الفلترة الافتراضية (رمادي) */
+.section-title-hot-products .product-tabs .tab-item {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    color: #999 !important;
+    cursor: pointer !important;
+    position: relative !important;
+    padding-bottom: 8px !important;
+    transition: all 0.3s ease !important;
+}
+
+/* التفاعل عند تمرير الماوس */
+.section-title-hot-products .product-tabs .tab-item:hover {
+    color: #ff6f61 !important;
+}
+
+/* 5. ربط الفلترة وتلوين التبويب النشط بالبرتقالي عند الضغط */
+#new-arrivals-tab:checked ~ .section-title-hot-products label[for="new-arrivals-tab"],
+#best-sellers-tab:checked ~ .section-title-hot-products label[for="best-sellers-tab"],
+#sale-items-tab:checked ~ .section-title-hot-products label[for="sale-items-tab"] {
+    color: #ff6f61 !important;
+    font-weight: bold !important;
+}
+
+/* ظهور الخط البرتقالي الأنيق تحت التبويب النشط */
+#new-arrivals-tab:checked ~ .section-title-hot-products label[for="new-arrivals-tab"]::after,
+#best-sellers-tab:checked ~ .section-title-hot-products label[for="best-sellers-tab"]::after,
+#sale-items-tab:checked ~ .section-title-hot-products label[for="sale-items-tab"]::after {
+    content: '' !important;
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 100% !important;
+    height: 2px !important;
+    background-color: #ff6f61 !important;
+}
+
+/* 6. كود الفلترة الذكي لإخفاء وإظهار المنتجات */
+.products-grid .product-card {
+    display: none !important; /* إخفاء الكل افتراضياً */
+}
+
+#new-arrivals-tab:checked ~ .products-grid .arrivals {
+    display: block !important;
+}
+
+#best-sellers-tab:checked ~ .products-grid .sellers {
+    display: block !important;
+}
+
+#sale-items-tab:checked ~ .products-grid .sale {
+    display: block !important;
+}
+
+/* تنسيق شكل الأيقونات نفسها كدوائر بيضاء بيضاوية */
+.product-actions i {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    font-size: 16px;
+}
+
+/* لما نوقف بالماوس على الأيقونة الفردية تتحول للبرتقالي وتبيض الكتابة */
+.product-actions i:hover {
+    background-color: #ff6f61; /* اللون البرتقالي الجميل */
+    color: #fff;
+    transform: translateY(-5px); /* حركة قفز خفيفة للأعلى */
+}
+
+/* الحركية (Hover Effect): لما نقف بالماوس على الكرت تطلع الأيقونات في الوسط */
+.product-card:hover .product-actions {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%); /* ترجع للسنتر بالظبط */
+}
+/* ─── كود فلترة وإخفاء المنتجات حسب التبويب النشط ─── */
+
+/* 1. إخفاء جميع الكروت افتراضياً */
+.products-grid .product-card {
+    display: none !important;
+}
+
+/* 2. إظهار منتجات New Arrivals فقط عند اختيارها */
+#new-arrivals-tab:checked ~ .products-grid .arrivals {
+    display: block !important;
+}
+
+/* 3. إظهار منتجات Best Sellers فقط عند اختيارها */
+#best-sellers-tab:checked ~ .products-grid .sellers {
+    display: block !important;
+}
+
+/* 4. إظهار منتجات Sale Items فقط عند اختيارها */
+#sale-items-tab:checked ~ .products-grid .sale {
+    display: block !important;
+}
+/* ==========================================================================
+   تنسيق سكشن عرض الصالون المميز (Featured Banner Section) باللون البرتقالي
+   ========================================================================== */
+
+/* الصندوق الرئيسي للسكشن */
+.featured-banner-section {
+    background-color: #faf8f5 !important; /* خلفية ناعمة ومريحة للعين */
+    padding: 60px 0 !important;
+    margin-top: 40px !important;
+}
+
+/* حاوية المحتوى المرنة */
+.banner-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 15px !important;
+    display: block !important; /* لضمان التوافقية */
+    overflow: hidden !important;
+}
+
+/* توزيع الحاوية إلى عمودين (صورة يمين وكلام يسار أو العكس) */
+.banner-image-box {
+    width: 45% !important;
+    float: left !important;
+    text-align: center !important;
+}
+
+.banner-image-box img {
+    max-width: 100% !important;
+    height: auto !important;
+    border-radius: 8px !important;
+}
+
+.banner-details-box {
+    width: 50% !important;
+    float: right !important;
+    padding-left: 20px !important;
+    box-sizing: border-box !important;
+}
+
+/* تنسيق العنوان */
+.banner-product-title {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    color: #222 !important;
+    margin-bottom: 15px !important;
+}
+
+/* تنسيق السعر باللون البرتقالي السحري الجديد */
+.banner-product-price {
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    color: #f03625 !important; /* اللون البرتقالي المطلوب */
+    margin-bottom: 20px !important;
+}
+
+/* تنسيق نص الوصف الجديد */
+.banner-product-desc {
+    font-size: 15px !important;
+    color: #666 !important;
+    line-height: 1.6 !important;
+    margin-bottom: 25px !important;
+}
+
+/* ستايل اختيار الألوان */
+.color-selection-wrapper {
+    margin-bottom: 25px !important;
+}
+
+.color-label {
+    font-weight: 600 !important;
+    color: #333 !important;
+    margin-right: 10px !important;
+}
+
+.color-options {
+    display: inline-block !important;
+    vertical-align: middle !important;
+}
+
+/* دوائر الألوان */
+.color-dot {
+    display: inline-block !important;
+    width: 22px !important;
+    height: 22px !important;
+    border-radius: 50% !important;
+    margin-right: 8px !important;
+    cursor: pointer !important;
+    border: 2px solid transparent !important;
+    transition: all 0.2s ease !important;
+}
+
+/* الدائرة الأولى غيرناها للبرتقالي لتتناسق مع الهوية */
+.color-pink { 
+    background-color: #eb682c !important; 
+}
+.color-purple { 
+    background-color: #4ab3e7 !important; 
+}
+.color-orange { 
+    background-color: #f0e73a !important; 
+}
+
+/* الدائرة النشطة يظهر حولها حافة */
+.color-dot.active {
+    border-color: #222 !important;
+}
+
+/* صف أزرار التحكم والكمية */
+.banner-actions-row {
+    margin-top: 30px !important;
+    overflow: hidden !important;
+}
+
+/* عداد الكمية (- 1 +) */
+.quantity-selector {
+    float: left !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    background: #fff !important;
+    margin-right: 15px !important;
+    overflow: hidden !important;
+}
+
+.qty-btn {
+    width: 35px !important;
+    height: 40px !important;
+    background: none !important;
+    border: none !important;
+    font-size: 18px !important;
+    cursor: pointer !important;
+    color: #555 !important;
+}
+
+.qty-input {
+    width: 40px !important;
+    height: 40px !important;
+    text-align: center !important;
+    border: none !important;
+    border-left: 1px solid #ddd !important;
+    border-right: 1px solid #ddd !important;
+    font-size: 15px !important;
+    font-weight: 600 !important;
+}
+
+/* زر أضف إلى السلة باللون البرتقالي بالكامل */
+.banner-add-to-cart-btn {
+    float: left !important;
+    height: 42px !important;
+    padding: 0 35px !important;
+    background-color: #f03625 !important; /* البرتقالي */
+    color: #fff !important;
+    border: none !important;
+    border-radius: 4px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    cursor: pointer !important;
+    margin-right: 15px !important;
+    transition: background-color 0.3s ease !important;
+}
+
+.banner-add-to-cart-btn:hover {
+    background-color: #f03625 !important; /* برتقالي أغمق شوية عند الوقوف بالماوس */
+}
+
+/* أيقونات التفاعل (القلب والعين) */
+.banner-icon-buttons {
+    float: left !important;
+}
+
+.banner-fav-btn,
+.banner-compare-btn {
+    width: 42px !important;
+    height: 42px !important;
+    background: #fff !important;
+    border: 1px solid #ddd !important;
+    border-radius: 4px !important;
+    margin-right: 8px !important;
+    cursor: pointer !important;
+    color: #666 !important;
+    transition: all 0.3s ease !important;
+}
+
+/* تأثير تحول الأيقونات للبرتقالي عند الـ hover */
+.banner-fav-btn:hover,
+.banner-compare-btn:hover {
+    background-color: #f03625 !important;
+    color: #fff !important;
+    border-color: #f03625 !important;
+}
+/* ==========================================================================
+   تنسيق سكشن آراء الزبائن باللغة الإنجليزية واللون البرتقالي
+   ========================================================================== */
+
+.reviews-section {
+    background-color: #fcfaf7 !important; /* خلفية ناعمة مريحة */
+    padding: 80px 0 !important;
+    text-align: center !important;
+    direction: ltr !important; /* تأكيد الاتجاه من اليسار لليمين للانجليزي */
+}
+
+.reviews-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+}
+
+/* العنوان الرئيسي بالبرتقالي */
+.reviews-main-title {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    color: #ff7052 !important; /* البرتقالي المميز */
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    margin-bottom: 50px !important;
+}
+
+/* شبكة توزيع البطاقات */
+.reviews-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)) !important;
+    gap: 30px !important;
+}
+
+/* تصميم الكرت */
+.review-card {
+    background-color: #ffffff !important;
+    border-radius: 15px !important;
+    padding: 40px 30px !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05) !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+    text-align: center !important;
+    border: 1px solid #f1ece6 !important;
+}
+
+.review-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 25px rgba(255, 111, 97, 0.1) !important;
+}
+
+/* الإطار الدائري للصورة */
+.reviewer-img-box {
+    width: 110px !important;
+    height: 110px !important;
+    margin: 0 auto 20px !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    border: 3px solid #ff7052 !important; /* الحافة البرتقالية */
+}
+
+.reviewer-img-box img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+}
+
+/* اسم الزبون */
+.reviewer-name {
+    font-size: 19px !important;
+    font-weight: 600 !important;
+    color: #333333 !important;
+    margin-bottom: 8px !important;
+    font-family: sans-serif !important;
+}
+
+/* النجوم البرتقالية */
+.rating-stars {
+    margin-bottom: 18px !important;
+    color: #ff7052 !important;
+    font-size: 15px !important;
+}
+
+/* نص الريفيو */
+.review-text {
+    font-size: 14px !important;
+    color: #666666 !important;
+    line-height: 1.6 !important;
+    font-style: italic !important;
+    font-family: sans-serif !important;
+}
+/* ==========================================================================
+   تنسيق الفوتر الاحترافي لموقع المفروشات باللون الأزرق السمائي والأبيض
+   ========================================================================== */
+
+.site-footer {
+    background-color:  #bbe0ef  !important; /* اللون الأزرق السمائي الأنيق (Sky Blue) بدل الأسود */
+    color: #222222 !important; /* تغيير لون النصوص الأساسية للداكن لضمان وضوح القراءة */
+    padding: 70px 0 0 0 !important;
+    font-family: sans-serif !important;
+    direction: ltr !important; 
+    text-align: left !important;
+}
+
+.footer-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    display: grid !important;
+    grid-template-columns: 1.2fr 0.8fr 0.8fr 1.2fr !important; 
+    gap: 40px !important;
+}
+
+/* عمود النبذة والبراند */
+.footer-brand-logo {
+    font-size: 22px !important;
+    font-weight: 700 !important;
+    letter-spacing: 1px !important;
+    margin-bottom: 20px !important;
+    color: #111111 !important; /* لون داكن وواضح على الخلفية السمائية */
+}
+
+.footer-brand-logo span {
+    color: #ffffff !important; /* كلمة FURNITURE تظهر بالأبيض النقي لتبرز بشكل جميل */
+}
+
+.footer-brand-desc {
+    font-size: 14px !important;
+    color: #444444 !important; /* لون رمادي داكن مريح للعين */
+    line-height: 1.6 !important;
+    margin-bottom: 20px !important;
+}
+
+/* قائمة الميزات وعلامات الصح */
+.footer-features-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 0 25px 0 !important;
+}
+
+.footer-features-list li {
+    font-size: 13px !important;
+    color: #333333 !important;
+    margin-bottom: 8px !important;
+    font-weight: 500 !important;
+}
+
+.footer-features-list li i {
+    color: #ffffff !important; /* علامة الصح بالأبيض لتكون واضحة وجذابة */
+    margin-right: 8px !important;
+}
+
+/* أيقونات السوشيال ميديا السفلى */
+.footer-social-icons a {
+    color: #222222 !important;
+    font-size: 18px !important;
+    margin-right: 15px !important;
+    transition: color 0.3s ease !important;
+}
+
+.footer-social-icons a:hover {
+    color: #ffffff !important; /* تتحول للأبيض النقي عند تمرير الماوس */
+}
+
+/* عناوين الأعمدة الداخلية */
+.footer-column-title {
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    color: #111111 !important;
+    margin-bottom: 25px !important;
+}
+
+/* القوائم والروابط السريعة */
+.footer-links {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.footer-links li {
+    margin-bottom: 12px !important;
+}
+
+.footer-links li a {
+    color: #444444 !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    transition: all 0.3s ease !important;
+}
+
+.footer-links li a:hover {
+    color: #ff6f61 !important; /* تتحول الرابط للأبيض عند التمرير */
+    padding-left: 5px !important;
+}
+
+/* قسم الصندوق البريدي والاشتراك */
+.newsletter-text {
+    font-size: 14px !important;
+    color: #444444 !important;
+    line-height: 1.5 !important;
+    margin-bottom: 20px !important;
+}
+
+.footer-newsletter-form {
+    display: flex !important;
+    margin-bottom: 12px !important;
+}
+
+.newsletter-input {
+    flex: 1 !important;
+    padding: 0 15px !important;
+    height: 44px !important;
+    background-color: #ffffff !important; /* صندوق الإدخال باللون الأبيض لسهولة الكتابة */
+    border: 1px solid #cccccc !important;
+    border-radius: 4px 0 0 4px !important;
+    color: #ff6f61 !important;
+    font-size: 14px !important;
+    outline: none !important;
+}
+
+.newsletter-btn {
+    padding: 0 20px !important;
+    height: 44px !important;
+    background-color: #ff6f61 !important; /* زر الاشتراك باللون الداكن ليبرز فوق الأزرق السمائي */
+    color: #fafafa !important;
+    border: none !important;
+    border-radius: 0 4px 4px 0 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s ease !important;
+}
+
+.newsletter-btn:hover {
+    background-color: #444444 !important;
+}
+
+.privacy-note {
+    font-size: 12px !important;color: #555555 !important;
+}
+
+/* شريط الحقوق السفلي بالكامل لسنة 2026 */
+.footer-bottom-bar {
+    margin-top: 60px !important;
+    border-top: 1px solid rgba(0, 0, 0, 0.08) !important; /* خط خفيف جداً يتماشى مع الـ Sky Blue */
+    padding: 25px 0 !important;
+}
+
+.footer-bottom-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.copyright-text {
+    font-size: 13px !important;
+    color: #333333 !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+}
+
+/* أيقونات الدفع الفيزا والماستر كارد */
+.footer-payment-icons {
+    color: #333333 !important;
+    font-size: 22px !important;
+}
+
+.footer-payment-icons i {
+    margin-left: 12px !important;
+    transition: color 0.3s ease !important;
+}
+
+.footer-payment-icons i:hover {
+    color: #ff6f61 !important;
+}
+/* ==========================================================================
+   تنسيق قسم ABOUT US والخدمات
+   ========================================================================== */
+.about-us-section {
+    padding: 80px 0 !important;
+    background-color: #ffffff !important;
+    text-align: center !important;
+    direction: ltr !important;
+}
+
+.about-container {
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 20px !important;
+}
+
+.about-info-box {
+    max-width: 700px !important;
+    margin: 0 auto 50px auto !important;
+}
+
+.about-title {
+    font-size: 32px !important;
+    font-weight: 700 !important;
+    color: #ff6f61 !important; /* اللون البرتقالي التابع للهوية */
+    margin-bottom: 20px !important;
+    text-transform: uppercase !important;
+}
+
+.about-desc {
+    font-size: 16px !important;
+    color: #555555 !important;
+    line-height: 1.7 !important;
+}
+
+.services-grid {
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)) !important;
+    gap: 30px !important;
+    margin-top: 20px !important;
+}
+
+.service-card {
+    background: #fdfcfb !important;
+    padding: 40px 25px !important;
+    border-radius: 12px !important;
+    border: 1px solid #f1ece6 !important;
+    transition: all 0.3s ease !important;
+}
+
+.service-card:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important;
+    border-color: #ff6f61 !important;
+}
+
+.service-icon {
+    font-size: 35px !important;
+    color: #ff6f61 !important;
+    margin-bottom: 20px !important;
+}
+
+.service-card h3 {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    color: #222222 !important;
+    margin-bottom: 12px !important;
+}
+
+.service-card p {
+    font-size: 14px !important;
+    color: #666666 !important;
+    line-height: 1.6 !important;
+}
+/* ==========================================================================
+   تنسيق نافذة الـ LOG IN بالـ CSS فقط
+   ========================================================================== */
+.login-modal-overlay {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    z-index: 9999 !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    transition: all 0.4s ease !important;
+}
+
+/* السحر كله هنا: لما الـ id يكون هو المستهدف في الرابط تفتح النافذة */
+.login-modal-overlay:target {
+    opacity: 1 !important;
+    pointer-events: auto !important;
+}
+
+.login-modal-card {
+    background-color: #f7f6f4 !important;
+    padding: 40px 30px !important;
+    border-radius: 16px !important;
+    width: 100% !important;
+    max-width: 400px !important;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15) !important;
+    position: relative !important;
+    text-align: center !important;
+    transform: translateY(-20px) !important;
+    transition: all 0.4s ease !important;
+}
+
+.login-modal-overlay:target .login-modal-card {
+    transform: translateY(0) !important;
+}
+
+/* زر الإغلاق X */
+.close-login-btn {
+    position: absolute !important;
+    top: 15px !important;
+    right: 20px !important;
+    font-size: 28px !important;
+    color: #888888 !important;
+    cursor: pointer !important;
+    text-decoration: none !important;
+    transition: color 0.3s !important;
+}
+
+.close-login-btn:hover {
+    color: #ff6f61 !important;
+}
+
+/* باقي التنسيقات العادية للهيدر والمدخلات */
+.login-header i {
+    font-size: 45px !important;
+    color: #222222 !important;
+    margin-bottom: 10px !important;
+}
+
+.login-header h2 {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #222222 !important;
+    margin-bottom: 25px !important;
+    letter-spacing: 1px !important;
+}
+
+.login-form .input-group {
+    margin-bottom: 20px !important;
+}
+
+.login-form input {
+    width: 100% !important;
+    padding: 14px 16px !important;
+    border: 1px solid #dcd8d3 !important;
+    border-radius: 8px !important;
+    background-color: #ffffff !important;
+    font-size: 15px !important;
+    color: #333333 !important;
+    outline: none !important;
+}
+
+.login-form input:focus {
+    border-color: #ff6f61 !important;
+}
+
+.login-submit-btn {
+    width: 100% !important;
+    padding: 14px !important;
+    background-color: #a3a19e !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: background-color 0.3s !important;
+}
+
+.login-submit-btn:hover {
+    background-color: #ff6f61 !important;
+}
+
+.login-footer {
+    margin-top: 20px !important;
+    font-size: 13px !important;
+}
+
+.login-footer a {
+    color: #ff6f61 !important;
+    text-decoration: none !important;
+    font-weight: 500 !important;
+}
+
+.login-footer p {
+    color: #666666 !important;
+    margin-top: 10px !important;
+} 
+/* ==========================================================================
+   📱 كود الميديا كويري الشامل والموحد لشاشات التلفون (ينحط في نهاية الملف)
+   ========================================================================== */
+@media (max-width: 768px) {
+    
+    /* 1. ضبط القائمة العلوية لتتوسط الشاشة */
+    .navbar {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+    }
+    nav ul {
+        flex-direction: row !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        gap: 10px !important;
+    }
+    nav ul li {
+        margin: 5px 10px !important;
+    }
+
+    /* 2. تصغير خط سكشن البانر الرئيسي (Hero) */
+    .hero {
+        height: auto !important;
+        padding: 40px 0 !important;
+    }
+    .hero-content {
+        flex-direction: column !important;
+        gap: 30px !important;
+        text-align: center !important;
+    }
+    .hero-text h1 {
+        font-size: 32px !important; /* حجم خط ممتاز ومريح للتلفون */
+        margin-bottom: 15px !important;
+    }
+    .hero-text span {
+        font-size: 14px !important;
+    }
+    .fade-in-right {
+        max-width: 100% !important;
+        width: 90% !important;
+    }
+
+    /* 3. ترتيب البانرات الفرعية عمودياً */
+    .furniture-banner {
+        flex-direction: column !important;
+        gap: 20px !important;
+        padding: 10px !important;
+    }
+    .furniture-banner .banner-item {
+        width: 100% !important;
+        height: 240px !important;
+    }
+
+    /* 4. جعل كروت المنتجات تعرض كرت واحد في السطر متناسق */
+    .products-grid {
+        grid-template-columns: 1fr !important; 
+        gap: 25px !important;
+        padding: 15px !important;
+    }
+    .products-grid .product-card {
+        width: 100% !important;
+        max-width: 320px !important;
+        margin: 0 auto !important;
+    }
+    .product-img {
+        height: 280px !important;
+    }
+
+    /* 5. ضبط سكشن الصالون المميز (Featured Banner) */
+    .banner-image-box, .banner-details-box {
+        width: 100% !important;
+        float: none !important;
+        padding: 0 !important;
+        margin-bottom: 25px !important;
+    }
+    .banner-product-title {
+        font-size: 22px !important;
+    }
+
+    /* 6. ترتيب سكشن المميزات عمودياً */
+    .features {
+        flex-direction: column !important;
+        gap: 20px !important;
+        padding: 40px 0 !important;
+    }
+
+    /* 7. ضبط الفوتر السفلي */
+    .footer-container {
+        grid-template-columns: 1fr !important;
+        gap: 30px !important;
+    }
+    .footer-bottom-container {
+        flex-direction: column !important;
+        gap: 15px !important;
+        text-align: center !important;
+    }
+
+    /* 8. نافذة تسجيل الدخول (Login Modal) */
+    .login-modal-card {
+        width: 90% !important; /* باش ما تلصقش في حواف شاشة التلفون */
+        padding: 25px !important;
+    }
+}

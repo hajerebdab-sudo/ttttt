@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urdan - موقع مفروشات</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <div class="container">
+            <p>مرحباً بك في متجرنا للمفروشات!</p>
+            <div class="top-links">
+                <span>LYD (Libya) <i class="fas fa-chevron-down"></i></span>
+                <span>English <i class="fas fa-chevron-down"></i></span>
+            </div>
+        </div>
+    </div>
+
+<header>
+    <div class="container navbar">
+        <div class="logo">
+            <h2>urdan<span>.</span></h2>
+        </div>
+        
+       <nav>
+    <ul class="main-nav">
+        <li class="active"><a href="#hero-section">HOME</a></li>
+        
+        <li><a href="#hot-products-section">SHOP</a></li>
+        
+        <li><a href="#featured-banner">PAGES</a></li>
+        
+        <li><a href="#about-us-section">ABOUT</a></li>
+        
+        <li><a href="#site-footer-section">CONTACT US</a></li>
+    </ul>
+</nav>
+
+        <div class="header-icons">
+            <i class="fas fa-search"></i>
+          <a href="#loginModal" style="color: inherit; text-decoration: none;">
+    <i class="far fa-user"></i>
+</a>
+            <i class="far fa-heart"></i>
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+    </div>
+</header>
+
+<section class="hero scroll-reveal" id="hero-section">
+        <div class="container hero-content">
+<div class="hero-text">
+    <div class="up-off">
+        <span class="line"></span>
+        <span class="text-off">UP TO 40% OFF</span>
+    </div>
+    <h1>Summer <br> Collection</h1>
+    <a href="#" class="btn-shop">Shop Now</a>
+</div>
+            <div class="hero-image">
+                <img src="img/hero-chair.png" alt="Furniture" class="fade-in-right">
+            </div>
+        </div>
+        <div class="slider-arrows">
+            <i class="fas fa-chevron-right next"></i>
+            <i class="fas fa-chevron-left prev"></i>
+        </div>
+    </section>
+    
+    <section class="furniture-banner container scroll-reveal " id="featured-banner">
+    <div class="banner-item">
+       <img src="img/dining.jpg" alt="Dining Furniture">
+        <div class="banner-content">
+            <span>UP TO 40% OFF</span>
+            <h3>Dining Furniture</h3>
+            <a href="#" class="btn-shop-sm">Shop Now</a>
+        </div>
+    </div>
+
+    <div class="banner-item">
+        <img src="img/living.jpg" alt="Bed Furniture">
+        <div class="banner-content">
+            <span>UP TO 40% OFF</span>
+            <h3>Bed Furniture</h3>
+            <a href="#" class="btn-shop-sm">Shop Now</a>
+        </div>
+    </div>
+</section>
+<section class="features container scroll-reveal">
+    <div class="feature-item">
+        <i class="fas fa-shipping-fast"></i>
+        <h4>Free Shipping</h4>
+        <p>توصيل سريع ومجاني لكل المدن</p>
+    </div>
+    <div class="feature-item">
+        <i class="fas fa-headset"></i>
+        <h4>Support 24/7</h4>
+        <p>دعم فني متواصل على مدار الساعة</p>
+    </div>
+    <div class="feature-item">
+        <i class="fas fa-undo"></i>
+        <h4>Money Return</h4>
+        <p>ضمان استرجاع الأموال في حال العيوب</p>
+    </div>
+    <div class="feature-item">
+        <i class="fas fa-percent"></i>
+        <h4>Order Discount</h4>
+        <p>تخفيضات مميزة عند الطلب الأول</p>
+    </div>
+</section> 
+<input type="radio" name="product-filter" id="new-arrivals-tab" checked style="display:none;">
+<input type="radio" name="product-filter" id="best-sellers-tab" style="display:none;">
+<input type="radio" name="product-filter" id="sale-items-tab" style="display:none;">
+
+<div class="section-title-hot-products" id="hot-products-section">
+    <h2>Hot Products</h2>
+    <div class="product-tabs">
+        <label for="new-arrivals-tab" class="tab-item">New Arrivals</label>
+        <label for="best-sellers-tab" class="tab-item">Best Sellers</label>
+        <label for="sale-items-tab" class="tab-item">Sale Items</label>
+    </div>
+</div>
+
+<div class="products-grid">
+
+    <div class="product-card arrivals">
+        <div class="product-img">
+            <span class="badge">-10%</span>
+            <img src="img/pro-1.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>New Modern Sofa Set</h4><div class="product-price"><span class="price">LYD 7.000</span></div></div>
+    </div>
+    <div class="product-card arrivals">
+        <div class="product-img">
+            <img src="img/pro-2.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Outdoor Lounge Set</h4><div class="product-price"><span class="price">LYD 3.445</span></div></div>
+    </div>
+    <div class="product-card arrivals">
+        <div class="product-img">
+            <img src="img/pro-3.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Modren Leather Sofa</h4><div class="product-price"><span class="price">LYD 9.000</span></div></div>
+    </div>
+    <div class="product-card arrivals">
+        <div class="product-img">
+            <img src="img/pro-4.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Classic Wooden Chair</h4><div class="product-price"><span class="price">LYD 800</span></div></div>
+    </div>
+    <div class="product-card arrivals">
+        <div class="product-img">
+            <img src="img/pro-5.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Cozy Round Armchair</h4><div class="product-price"><span class="price">LYD 1.500</span></div></div>
+    </div>
+
+    <div class="product-card sellers">
+        <div class="product-img">
+            <img src="img/pro-6.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Floral Bedding</h4><div class="product-price"><span class="price">LYD 500</span></div></div>
+    </div>
+    <div class="product-card sellers">
+        <div class="product-img">
+            <img src="img/pro-7.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Decrative Cushions</h4><div class="product-price"><span class="price">LYD 50</span></div></div>
+    </div>
+    <div class="product-card sellers">
+        <div class="product-img">
+            <img src="img/pro-8.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Floral Print Cushion</h4><div class="product-price"><span class="price">LYD 70</span></div></div>
+    </div>
+    <div class="product-card sellers">
+        <div class="product-img">
+            <img src="img/pro-9.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Stylish Swing Chair</h4><div class="product-price"><span class="price">LYD 2.500</span></div></div>
+    </div>
+    <div class="product-card sellers">
+        <div class="product-img">
+            <img src="img/pro-10.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Floding Outdoor Cairs</h4><div class="product-price"><span class="price">LYD 5.250</span></div></div>
+    </div>
+
+    <div class="product-card sale">
+        <div class="product-img">
+            <img src="img/pro-11.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Nesting Coffee Taples</h4><div class="product-price"><span class="price">LYD 1.000</span> <span class="old-price" style="text-decoration: line-through; color: #aaa; margin-left: 10px;">LYD200.00</span></div></div>
+    </div>
+    <div class="product-card sale">
+        <div class="product-img">
+            <img src="img/pro-12.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Chunky Knit Blanket</h4><div class="product-price"><span class="price">LYD 220</span> <span class="old-price" style="text-decoration: line-through; color: #aaa; margin-left: 10px;">LYD60.00</span></div></div>
+    </div>
+    <div class="product-card sale">
+        <div class="product-img">
+            <img src="img/pro-13.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Crochet Patchwork Blanket</h4><div class="product-price"><span class="price">LYD 199</span> <span class="old-price" style="text-decoration: line-through; color: #aaa; margin-left: 10px;">LYD30.00</span></div></div>
+    </div>
+    <div class="product-card sale">
+        <div class="product-img">
+            <img src="img/pro-14.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Coffee Taples</h4><div class="product-price"><span class="price">LYD 899</span> <span class="old-price" style="text-decoration: line-through; color: #aaa; margin-left: 10px;">LYD250.00</span></div></div>
+    </div>
+    <div class="product-card sale">
+        <div class="product-img">
+            <img src="img/pro-15.png" alt="Product">
+            <div class="product-actions"><i class="far fa-heart"></i><i class="fas fa-shopping-cart"></i><i class="far fa-eye"></i></div>
+            <button class="add-to-cart">Add to cart</button>
+        </div>
+        <div class="product-info"><h4>Modern Terracotta Sofa</h4><div class="product-price"><span class="price">LYD 6000</span> <span class="old-price" style="text-decoration: line-through; color: #aaa; margin-left: 10px;">LYD80.00</span></div></div>
+    </div>
+
+</div>
+<section class="featured-banner-section">
+    <div class="banner-container">
+        
+        <div class="banner-image-box">
+            <img src="img/pro-1.png" alt="Modern Sofa Set" id="main-banner-img">
+        </div>
+
+        <div class="banner-details-box">
+            <h2 class="banner-product-title">Modern Sofa Set</h2>
+            <div class="banner-product-price">lYD 7.000</div>
+            
+            <p class="banner-product-desc">
+                Modern luxury meets everyday comfort. This premium sofa set is crafted with high-quality fabric and a sturdy wooden frame, designed to bring a touch of elegance and a cozy vibe to your living room.
+            </p>
+
+            <div class="color-selection-wrapper">
+                <span class="color-label">Color:</span>
+                <div class="color-options">
+                    <span class="color-dot color-pink active" data-color="pink"></span>
+                    <span class="color-dot color-purple" data-color="purple"></span>
+                    <span class="color-dot color-orange" data-color="orange"></span>
+                </div>
+            </div>
+
+            <div class="banner-actions-row">
+                <div class="quantity-selector">
+                    <button class="qty-btn minus">-</button>
+                    <input type="text" value="1" class="qty-input">
+                    <button class="qty-btn plus">+</button>
+                </div>
+
+                <button class="banner-add-to-cart-btn">Add to cart</button>
+
+                <div class="banner-icon-buttons">
+                    <button class="banner-fav-btn"><i class="far fa-heart"></i></button>
+                    <button class="banner-compare-btn"><i class="far fa-eye"></i></button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section class="about-us-section" id="about-us-section">
+    <div class="about-container">
+        
+        <div class="about-info-box">
+            <h2 class="about-title">About Our Company</h2>
+            <p class="about-desc">
+                Since day one, our mission has been to bring comfort and luxury into every home. We specialize in crafting high-quality furniture, modern sofa sets, and elegant interior pieces that blend timeless aesthetics with maximum durability.
+            </p>
+        </div>
+
+        <div class="services-grid">
+            
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-couch"></i></div>
+                <h3>Premium Quality</h3>
+                <p>We use the finest luxury fabrics and exceptionally strong wooden frames built to last for generations.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-pencil-ruler"></i></div>
+                <h3>Modern Designs</h3>
+                <p>Our pieces are crafted by top interior experts to follow the latest global trends and elegance.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon"><i class="fas fa-truck"></i></div>
+                <h3>Fast & Safe Delivery</h3>
+                <p>We provide professional delivery and expert setup services directly to your living space safely.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="reviews-section">
+    <div class="reviews-container">
+        <h2 class="reviews-main-title">What Our Customers Say</h2>
+        
+        <div class="reviews-grid">
+            
+            <div class="review-card">
+                <div class="reviewer-img-box">
+                    <img src="img/user1.png" alt="Emily Watson">
+                </div>
+                <h3 class="reviewer-name">Emily Watson</h3>
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    "The sofa quality is absolutely outstanding! The fabric feels premium, and the craftsmanship is incredibly neat. It brought a whole new level of luxury to my living room. Fast delivery too!"
+                </p>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-img-box">
+                    <img src="img/user2.png" alt="James Lawson">
+                </div>
+                <h3 class="reviewer-name">James Lawson</h3>
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    "Excellent customer service and modern designs that match the trend. The sofa I bought is super comfortable; the foam and structure are highly durable. Highly recommend their furniture!"
+                </p>
+            </div>
+
+            <div class="review-card">
+                <div class="reviewer-img-box">
+                    <img src="img/user3.png" alt="Sophia Miller">
+                </div>
+                <h3 class="reviewer-name">Sophia Miller</h3>
+                <div class="rating-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="review-text">
+                    "An amazing shopping experience from start to finish. The colors match the website photos perfectly, and their delivery service was so professional. It’s a masterpiece in my home!"
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+<footer class="site-footer" id="site-footer-section">
+    <div class="footer-container">
+        
+        <div class="footer-column footer-about">
+            <h2 class="footer-brand-logo">URDAN <span>FURNITURE</span></h2>
+            <p class="footer-brand-desc">
+                A premium luxury furniture brand dedicated to timeless comfort, exceptional craftsmanship, and modern elegance designed to redefine your living spaces.
+            </p>
+            <ul class="footer-features-list">
+                <li><i class="fas fa-check"></i> 100% Premium Fabrics</li>
+                <li><i class="fas fa-check"></i> Highly Durable Wooden Frames</li>
+                <li><i class="fas fa-check"></i> Custom Ergonomic Designs</li>
+            </ul>
+            <div class="footer-social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column">
+            <h3 class="footer-column-title">Shop Collections</h3>
+            <ul class="footer-links">
+                <li><a href="#">Luxury Sofa Sets</a></li>
+                <li><a href="#">Modern Armchairs</a></li>
+                <li><a href="#">Stylish Swing Chairs</a></li>
+                <li><a href="#">Classic Wooden Chairs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h3 class="footer-column-title">Customer Care</h3>
+            <ul class="footer-links">
+                <li><a href="#">FAQ & Help Center</a></li>
+                <li><a href="#">Track Your Order</a></li>
+                <li><a href="#">Shipping & Delivery Info</a></li>
+                <li><a href="#">Warranty & Returns</a></li>
+                <li><a href="#">Contact Support</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column footer-newsletter">
+            <h3 class="footer-column-title">Stay Updated</h3>
+            <p class="newsletter-text">Join our newsletter for exclusive offers, styling interior tips, and new furniture arrivals.</p>
+            <form class="footer-newsletter-form" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Enter your email" required class="newsletter-input">
+                <button type="submit" class="newsletter-btn">Subscribe</button>
+            </form>
+            <p class="privacy-note">We respect your privacy. No spam, ever.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom-bar">
+        <div class="footer-bottom-container">
+            <p class="copyright-text">&copy; 2026 URDAN FURNITURE — All Rights Reserved.</p>
+            <div class="footer-payment-icons">
+                <i class="fab fa-cc-visa"></i>
+                <i class="fab fa-cc-mastercard"></i>
+                <i class="fab fa-cc-paypal"></i>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="login-modal-overlay" id="loginModal">
+    <div class="login-modal-card">
+        <a href="#" class="close-login-btn">&times;</a>
+        
+        <div class="login-header">
+            <i class="fas fa-user-circle"></i>
+            <h2>LOG IN</h2>
+        </div>
+
+        <form class="login-form">
+            <div class="input-group">
+                <input type="text" placeholder="Enter username or email" required>
+            </div>
+            <div class="input-group">
+                <input type="password" placeholder="Enter password" required>
+            </div>
+            <button type="submit" class="login-submit-btn">Login</button>
+        </form>
+        
+        <div class="login-footer">
+            <a href="#">Forgot Password?</a>
+            <p>Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+   
+                
